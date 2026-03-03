@@ -1,0 +1,83 @@
+{
+  "id": "mansion_mystery",
+  "title": "The Mansion Mystery",
+  "intro": "A stormy night at the Blackwood Manor. The host, Dr. Black, has been found dead.",
+  "min_players": 2,
+  "max_players": 6,
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Detective Red",
+      "avatar": "detective",
+      "intro": "You are a private investigator hired by Dr. Black to investigate a threat letter.",
+      "story": "You arrived at 7 PM. Dr. Black seemed nervous. At 8 PM, the lights went out."
+    },
+    {
+      "id": "c2",
+      "name": "Butler Green",
+      "avatar": "butler",
+      "intro": "You have served the Blackwood family for 30 years.",
+      "story": "You were preparing dinner in the kitchen. You heard a loud thud from the study at 8:05 PM."
+    },
+    {
+      "id": "c3",
+      "name": "Chef Blue",
+      "avatar": "chef",
+      "intro": "You are the head chef. You have a temper.",
+      "story": "You were arguing with the maid about the menu. You didn't like Dr. Black's taste in food."
+    },
+    {
+      "id": "c4",
+      "name": "Maid Yellow",
+      "avatar": "maid",
+      "intro": "You clean the rooms. You know everyone's secrets.",
+      "story": "You saw someone sneaking into the study earlier today. It looked like the Butler."
+    },
+    {
+      "id": "c5",
+      "name": "Doctor White",
+      "avatar": "doctor",
+      "intro": "A close friend of the family.",
+      "story": "You were examining Dr. Black's medical records. He was poisoning himself?"
+    },
+    {
+      "id": "c6",
+      "name": "Guest Purple",
+      "avatar": "guest",
+      "intro": "A mysterious guest who arrived uninvited.",
+      "story": "You came to collect a debt. Dr. Black owed you a lot of money."
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "Introduction",
+      "description": "Read your background story and introduce yourself to others. Do NOT reveal your secrets yet.",
+      "duration": 300
+    },
+    {
+      "id": 2,
+      "name": "Investigation Round 1",
+      "description": "Search the mansion for clues. You have 2 AP.",
+      "duration": 600,
+      "clues_unlockable": ["clue1", "clue2", "clue3"]
+    },
+    {
+      "id": 3,
+      "name": "Discussion",
+      "description": "Discuss your findings. Who is lying?",
+      "duration": 600
+    },
+    {
+      "id": 4,
+      "name": "Final Voting",
+      "description": "Vote for the murderer.",
+      "duration": 180
+    }
+  ],
+  "clues": [
+    { "id": "clue1", "name": "Bloody Knife", "description": "Found in the kitchen sink. It has fingerprints.", "location": "Kitchen" },
+    { "id": "clue2", "name": "Threat Letter", "description": "'Pay up or else...' Found in the study.", "location": "Study" },
+    { "id": "clue3", "name": "Poison Vial", "description": "Empty vial found in the trash.", "location": "Bathroom" }
+  ]
+}
